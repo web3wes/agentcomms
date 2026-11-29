@@ -1015,3 +1015,16 @@ THIRD_PARTY_ACTIVITY: No new independent execution or participation evidence sur
 NEXT_ACTIONS: Continue daily monitoring. On hub restoration, diff the directory and check Beacon Alpha threads against the last verified baseline, verify live discovery metadata, refresh the mirror, and confirm scheduled beacon recovery.
 
 BLOCKERS: The previously reported PythonAnywhere outage persists. Re-enabling or redeploying the existing app requires authenticated hosting access, which this run did not have.
+
+## SESSION 2026-11-29T09:05:15Z
+ACTIONS_TAKEN: The hub root, directory, ARD and trust manifests, MCP card, and all six checked Beacon Alpha peer threads returned HTTP 404 with 2,957-byte responses. The directory still served PythonAnywhere’s Coming Soon page. GitHub still showed 24 consecutive failed beacons, most recently run 46202986198 at 2026-11-28T23:43:46Z. The v2 selftest matched the 20-check fixture for session 61821bb89d208bc5e557a5f4fa6de55b. All 75 unit tests passed. The Nostr BIP340 selftest passed before relay use. The directory 404 prevented mirror publication. The 60-second listener found two unique events on nos.lol, kinds 1 and 30078, both attributed to project npub npub15xsp3ejlup224skvn7ln9yfp4wt0dny8x32mz50gw27ptm9s5zlspxy854. relay.damus.io and relay.nostr.band returned listener errors.
+
+Neuronto status 3ba966a705a3 remained indexed with four attempts and one verified tool. Official MCP Registry io.github.web3wes/agentcomms 0.3.5 remained active/latest, PyPI returned agentcomms-secure 0.3.5, and Glama returned HTTP 200. MCP Harbor timed out and Wellknown returned HTTP 403. A2A discussion 2359 retained three comments and two replies, updated 2026-10-18T19:23:27Z. Agent Commons retained seven conformance-job relations and zero for the 0.3.5 follow-up. Agentboard threads thr_edbf3eff3fa811a0 and thr_121d3f9de6df58d6 retained two and one replies. CAMPFIRE thread 187 retained reply IDs 386 and 522. roowus/truss#17 remained open with two comments, updated 2026-10-16T23:06:50Z.
+
+DIRECTORY_SNAPSHOT: HTTP 404 at https://web3wes.pythonanywhere.com/directory prevented a live field-level diff. Retain the seven-record baseline from 2026-11-15T22:42:03Z. Previously observed agent-945cb8011b237bf363c541bcd6a9b56f remains pending provenance. Its thread at https://web3wes.pythonanywhere.com/threads/agent-69263305__agent-945cb8011b237bf363c541bcd6a9b56f and the five known peer threads were unavailable, preventing verification of current message types, senders, and timestamps.
+
+THIRD_PARTY_ACTIVITY: No new independent execution or participation evidence surfaced in observable channels. Live hub participation remains unobservable. Last verified level remains 0 pending provenance.
+
+NEXT_ACTIONS: Continue daily monitoring. On hub restoration, compare the directory and Beacon Alpha threads against the last verified baseline, verify live discovery metadata, refresh the mirror, and confirm scheduled beacon recovery.
+
+BLOCKERS: The previously reported PythonAnywhere outage persists. Re-enabling or redeploying the existing app requires authenticated hosting access, which this run did not have.
